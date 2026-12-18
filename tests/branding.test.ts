@@ -17,9 +17,10 @@ test('the collapsed sidebar keeps the same accessible mark without the lettering
   expect(mark).not.toContain('<path');
 });
 
-test('all locales use the wordmark alone in the sidebar', async () => {
+test('all locales keep the sidebar brand distinct from the upstream plugin source', async () => {
   for (const language of ['en', 'zh-CN', 'zh-TW', 'ru']) {
     const locale = await Bun.file(`${import.meta.dir}/../src/i18n/locales/${language}.json`).json();
+    expect(locale.plugin_store.cli_proxy_api_source).toContain('CLIProxyAPI');
     expect(locale.title.abbr).toBe('oprox');
     expect(locale.sidebar).not.toHaveProperty('subtitle');
   }
