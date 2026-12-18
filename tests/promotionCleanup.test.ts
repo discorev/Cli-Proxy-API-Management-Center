@@ -95,8 +95,8 @@ describe('promotion cleanup', () => {
   });
 
   test('uses fork links without changing docs or plugin trust links', () => {
-    const mainRepo = 'https://github.com/discorev/CLIProxyAPI';
-    const panelRepo = 'https://github.com/discorev/Cli-Proxy-API-Management-Center';
+    const mainRepo = 'https://github.com/discorev/oprox';
+    const panelRepo = 'https://github.com/discorev/oprox-dashboard';
     const systemPage = read('src/pages/SystemPage.tsx');
     const connectivity = read('src/features/config/components/sections/SectionConnectivity.tsx');
 

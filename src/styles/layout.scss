@@ -498,40 +498,19 @@
     color: var(--text-primary);
   }
 
-  .sidebar-brand-logo {
-    width: 30px;
-    height: 30px;
-    object-fit: contain;
-    border-radius: 7px;
-    box-shadow: none;
-    flex-shrink: 0;
-  }
-
-  .sidebar-brand-text {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-    line-height: 1.15;
-  }
-
-  .sidebar-brand-title {
-    min-width: 0;
-    overflow: hidden;
+  .sidebar-wordmark,
+  .sidebar-mark {
+    height: auto;
+    max-width: 100%;
     color: var(--text-primary);
-    font-size: 15px;
-    font-weight: 800;
-    letter-spacing: 0;
-    white-space: nowrap;
   }
 
-  .sidebar-brand-subtitle {
-    margin-top: 1px;
-    overflow: hidden;
-    font-size: 10.5px;
-    font-weight: 500;
-    color: var(--text-secondary);
-    text-overflow: ellipsis;
-    white-space: nowrap;
+  .sidebar-wordmark {
+    width: 142px;
+  }
+
+  .sidebar-mark {
+    width: 40px;
   }
 
   .nav-section {
