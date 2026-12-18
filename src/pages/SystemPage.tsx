@@ -17,7 +17,7 @@ import { useApiKeysForModels } from '@/hooks/useApiKeysForModels';
 import { formatDateTimeValue } from '@/utils/format';
 import { classifyModels } from '@/utils/models';
 import { STORAGE_KEY_AUTH } from '@/utils/constants';
-import { INLINE_LOGO_JPEG } from '@/assets/logoInline';
+import { OproxLogo } from '@/components/OproxLogo';
 import iconGemini from '@/assets/icons/gemini.svg';
 import iconClaude from '@/assets/icons/claude.svg';
 import iconMeta from '@/assets/icons/meta.svg';
@@ -299,8 +299,7 @@ export function SystemPage() {
       <div className={styles.content}>
         <Card className={styles.aboutCard}>
           <div className={styles.aboutHeader}>
-            <img src={INLINE_LOGO_JPEG} alt="CPAMC" className={styles.aboutLogo} />
-            <div className={styles.aboutTitle}>{t('system_info.about_title')}</div>
+            <OproxLogo className={styles.aboutLogo} label={t('system_info.about_title')} />
           </div>
 
           <div className={styles.aboutInfoGrid}>
@@ -351,7 +350,7 @@ export function SystemPage() {
           <p className={styles.sectionDescription}>{t('system_info.quick_links_desc')}</p>
           <div className={styles.quickLinks}>
             <a
-              href="https://github.com/discorev/CLIProxyAPI"
+              href="https://github.com/discorev/oprox"
               target="_blank"
               rel="noopener noreferrer"
               className={styles.linkCard}
@@ -369,7 +368,7 @@ export function SystemPage() {
             </a>
 
             <a
-              href="https://github.com/discorev/Cli-Proxy-API-Management-Center"
+              href="https://github.com/discorev/oprox-dashboard"
               target="_blank"
               rel="noopener noreferrer"
               className={styles.linkCard}

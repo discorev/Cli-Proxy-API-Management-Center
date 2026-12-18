@@ -1,21 +1,21 @@
 <div align="center">
 
-<img src="./logo.jpg" alt="CLI Proxy API" width="144">
+<img src="./src/assets/op.svg" alt="oprox" width="144">
 
-# CLI Proxy API Management Center
+# oprox Management Center
 
 **Your proxy, at a glance. Your configuration, in control.**
 
-A lightweight Web UI for CLI Proxy API.<br>
+A lightweight Web UI for oprox.<br>
 Manage providers, credentials, quotas, and logs — from a single HTML file.
 
-[![Backend: v8](https://img.shields.io/badge/Backend-v8-5865F2?style=flat-square)](https://github.com/discorev/CLIProxyAPI)
+[![Backend: v8](https://img.shields.io/badge/Backend-v8-5865F2?style=flat-square)](https://github.com/discorev/oprox)
 [![Single-file build](https://img.shields.io/badge/Build-single_HTML-0F766E?style=flat-square)](#deployment)
 [![License: MIT](https://img.shields.io/badge/License-MIT-64748B?style=flat-square)](LICENSE)
 
 **English** · [简体中文](README_CN.md)
 
-[Get started](#quick-start) · [Features](#features) · [Development](#development) · [Releases](https://github.com/discorev/Cli-Proxy-API-Management-Center/releases)
+[Get started](#quick-start) · [Features](#features) · [Development](#development) · [Releases](https://github.com/discorev/oprox-dashboard/releases)
 
 </div>
 
@@ -32,13 +32,13 @@ From everyday configuration to troubleshooting, keep the essentials close at han
 **Single-file deployment** · **Responsive layout** · **Four UI languages**
 
 > [!IMPORTANT]
-> Requires **CLI Proxy API ≥ 8.0.0**; the latest v8 release is recommended. This repository is the management UI, not the proxy — it does not forward traffic. It uses the **v8 Management API** (`/v8/management`) and v8 configuration layout, with no v0 fallback. Plugin resources and custom extensions retain their backend-declared paths.
+> Requires **oprox ≥ 8.0.0**; the latest v8 release is recommended. This repository is the management UI, not the proxy — it does not forward traffic. It uses the **v8 Management API** (`/v8/management`) and v8 configuration layout, with no v0 fallback. Plugin resources and custom extensions retain their backend-declared paths.
 
 ## Quick start
 
-The UI is bundled with [CLI Proxy API](https://github.com/discorev/CLIProxyAPI). No separate frontend deployment is needed for the standard setup.
+The UI is bundled with [oprox](https://github.com/discorev/oprox). No separate frontend deployment is needed for the standard setup.
 
-1. Start your CLI Proxy API service.
+1. Start your oprox service.
 2. Open `http://<host>:<api_port>/management.html`.
 3. Enter your **management key** and connect.
 
@@ -52,7 +52,7 @@ The API address is detected from the page URL and can be changed manually.
 
 The UI accepts addresses such as `localhost:8317`, `https://example.com:8317`, or `http://example.com:8317/v8/management`; the management suffix is removed automatically.
 
-Management requests use `Authorization: Bearer <MANAGEMENT_KEY>`. Remote access may require `management.allow-remote: true` on the server. See the [backend documentation](https://github.com/discorev/CLIProxyAPI) for authentication rules and server-side limits.
+Management requests use `Authorization: Bearer <MANAGEMENT_KEY>`. Remote access may require `management.allow-remote: true` on the server. See the [backend documentation](https://github.com/discorev/oprox) for authentication rules and server-side limits.
 
 </details>
 
@@ -157,6 +157,6 @@ Use a trusted device or dedicated browser profile. Enable remote management only
 
 <div align="center">
 
-[CLI Proxy API](https://github.com/discorev/CLIProxyAPI) · [Report an issue](https://github.com/discorev/Cli-Proxy-API-Management-Center/issues) · [MIT License](LICENSE)
+[oprox](https://github.com/discorev/oprox) · [Report an issue](https://github.com/discorev/oprox-dashboard/issues) · [MIT License](LICENSE)
 
 </div>

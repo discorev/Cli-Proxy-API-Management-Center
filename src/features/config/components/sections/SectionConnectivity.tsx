@@ -182,7 +182,7 @@ export function SectionConnectivity({
               <FieldAnchor fieldId="rmPanelRepo">
                 <Input
                   label={t('config_management.visual.sections.remote.panel_repo')}
-                  placeholder="https://github.com/discorev/Cli-Proxy-API-Management-Center"
+                  placeholder="https://github.com/discorev/oprox-dashboard"
                   value={values.rmPanelRepo}
                   onChange={(e) => onChange({ rmPanelRepo: e.target.value })}
                   disabled={disabled}

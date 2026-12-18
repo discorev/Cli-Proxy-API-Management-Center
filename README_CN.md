@@ -1,21 +1,21 @@
 <div align="center">
 
-<img src="./logo.jpg" alt="CLI Proxy API" width="144">
+<img src="./src/assets/op.svg" alt="oprox" width="144">
 
-# CLI Proxy API 管理中心
+# oprox 管理中心
 
 **运行状态，一目了然。服务配置，尽在掌握。**
 
-为 CLI Proxy API 打造的轻量 Web 管理界面。<br>
+为 oprox 打造的轻量 Web 管理界面。<br>
 提供商、凭据、配额与日志，一个 HTML 文件即可管理。
 
-[![后端：v8](https://img.shields.io/badge/Backend-v8-5865F2?style=flat-square)](https://github.com/discorev/CLIProxyAPI)
+[![后端：v8](https://img.shields.io/badge/Backend-v8-5865F2?style=flat-square)](https://github.com/discorev/oprox)
 [![单文件构建](https://img.shields.io/badge/Build-single_HTML-0F766E?style=flat-square)](#部署)
 [![许可证：MIT](https://img.shields.io/badge/License-MIT-64748B?style=flat-square)](LICENSE)
 
 [English](README.md) · **简体中文**
 
-[快速开始](#快速开始) · [功能一览](#功能一览) · [本地开发](#本地开发) · [下载发布版本](https://github.com/discorev/Cli-Proxy-API-Management-Center/releases)
+[快速开始](#快速开始) · [功能一览](#功能一览) · [本地开发](#本地开发) · [下载发布版本](https://github.com/discorev/oprox-dashboard/releases)
 
 </div>
 
@@ -32,13 +32,13 @@
 **单文件部署** · **响应式布局** · **四种界面语言**
 
 > [!IMPORTANT]
-> 需要 **CLI Proxy API ≥ 8.0.0**，推荐使用最新 v8 版本。本仓库仅包含管理界面，**不是代理本体，不参与流量转发**。仅使用 **v8 Management API**（`/v8/management`）与 v8 配置结构，不提供 v0 回退；插件资源与自定义扩展保留后端声明的路径。
+> 需要 **oprox ≥ 8.0.0**，推荐使用最新 v8 版本。本仓库仅包含管理界面，**不是代理本体，不参与流量转发**。仅使用 **v8 Management API**（`/v8/management`）与 v8 配置结构，不提供 v0 回退；插件资源与自定义扩展保留后端声明的路径。
 
 ## 快速开始
 
-[CLI Proxy API](https://github.com/discorev/CLIProxyAPI) 已内置 Web UI，常规使用无需单独部署前端。
+[oprox](https://github.com/discorev/oprox) 已内置 Web UI，常规使用无需单独部署前端。
 
-1. 启动 CLI Proxy API 服务。
+1. 启动 oprox 服务。
 2. 打开 `http://<host>:<api_port>/management.html`。
 3. 输入 **管理密钥** 并连接。
 
@@ -52,7 +52,7 @@
 
 支持 `localhost:8317`、`https://example.com:8317` 或 `http://example.com:8317/v8/management` 等地址格式；管理接口后缀会被自动移除。
 
-管理请求使用 `Authorization: Bearer <MANAGEMENT_KEY>`。远程访问可能需要在服务端开启 `management.allow-remote: true`。完整鉴权规则与服务端限制请参考[后端文档](https://github.com/discorev/CLIProxyAPI)。
+管理请求使用 `Authorization: Bearer <MANAGEMENT_KEY>`。远程访问可能需要在服务端开启 `management.allow-remote: true`。完整鉴权规则与服务端限制请参考[后端文档](https://github.com/discorev/oprox)。
 
 </details>
 
@@ -157,6 +157,6 @@ bun run dev
 
 <div align="center">
 
-[CLI Proxy API](https://github.com/discorev/CLIProxyAPI) · [反馈问题](https://github.com/discorev/Cli-Proxy-API-Management-Center/issues) · [MIT 许可证](LICENSE)
+[oprox](https://github.com/discorev/oprox) · [反馈问题](https://github.com/discorev/oprox-dashboard/issues) · [MIT 许可证](LICENSE)
 
 </div>

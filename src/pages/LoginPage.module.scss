@@ -25,63 +25,10 @@
   }
 }
 
-// 品牌文字容器
-.brandContent {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  width: 100%;
-  padding: 0;
-  gap: 0;
+.brandMark {
+  width: min(64%, 360px);
 }
 
-// 品牌大字淡入动画
-@keyframes brandFadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(-10px);
-  }
-  to {
-    opacity: var(--target-opacity, 0.9);
-    transform: translateY(0);
-  }
-}
-
-// 品牌大字
-.brandWord {
-  font-size: 14vw;
-  font-weight: 900;
-  color: rgba(255, 255, 255, 0.9);
-  letter-spacing: -0.02em;
-  line-height: 0.85;
-  text-transform: uppercase;
-  font-family:
-    -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
-  text-align: right;
-  padding-right: 0;
-  opacity: 0;
-  animation: brandFadeIn 0.8s ease-out forwards;
-
-  // 不同字有不同的透明度和延迟，从上到下依次显现
-  &:nth-child(1) {
-    --target-opacity: 0.95;
-    animation-delay: 0.1s;
-  }
-
-  &:nth-child(2) {
-    --target-opacity: 0.7;
-    animation-delay: 0.35s;
-  }
-
-  &:nth-child(3) {
-    --target-opacity: 0.45;
-    animation-delay: 0.6s;
-  }
-}
-
-// 右侧功能交互区
 .formPanel {
   flex: 1;
   display: flex;
@@ -108,17 +55,6 @@
   gap: $spacing-xl;
 }
 
-// Logo
-.logo {
-  width: 80px;
-  height: 80px;
-  border-radius: $radius-lg;
-  object-fit: cover;
-  box-shadow: var(--shadow-lg);
-  border: 3px solid var(--border-color);
-}
-
-// 登录表单卡片
 .loginCard {
   width: 100%;
   background: var(--bg-primary);
@@ -157,12 +93,10 @@
 
 // 标题
 .title {
-  font-size: 22px;
-  font-weight: 800;
+  width: 120px;
   color: var(--text-primary);
 }
 
-// 副标题
 .subtitle {
   color: var(--text-secondary);
   font-size: 14px;
@@ -278,24 +212,17 @@
 }
 
 // 启动动画 Logo
+.splashTitle {
+  margin: 0;
+  line-height: 0;
+}
+
 .splashLogo {
-  height: 80px;
-  width: auto;
-  border-radius: $radius-lg;
-  box-shadow: $shadow-lg;
+  width: min(220px, 80vw);
+  color: var(--text-primary);
   animation: splashLogoPulse 1.5s ease-in-out infinite;
 }
 
-// 启动动画标题
-.splashTitle {
-  font-size: 28px;
-  font-weight: 800;
-  color: var(--text-primary);
-  margin: 0;
-  letter-spacing: -0.5px;
-}
-
-// 启动动画副标题
 .splashSubtitle {
   font-size: 16px;
   font-weight: 500;
